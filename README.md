@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StudentManagement
 
 A beginner-friendly Python project for managing student details and demonstrating Git/GitHub version-control operations.
@@ -94,3 +95,6 @@ git push -u origin main
 Replace `YOUR_USERNAME` with your GitHub username.
 
 To demonstrate a normal fork-and-pull-request workflow, fork another user's public practice repository, make a change in your fork, push it, and open a Pull Request against the original repository.
+=======
+# StudentManagement
+>>>>>>> 505cc90de76301f1d274e4b1b794b980d9597c03
