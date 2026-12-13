@@ -40,3 +40,5 @@ def search_student(student_id):
 
 def display_course(student):
     print("Course:", student.course)
+def count_students():
+    print("Total Students:", len(students))
